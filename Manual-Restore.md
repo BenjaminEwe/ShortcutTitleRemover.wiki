@@ -33,6 +33,8 @@ The script creates the following files:
 
 A folder ``C:\ProgramData\ShortcutHider`` with a single transparent .ico file ``BlankIconForHidingShortcutArrow``
 
+A registry key ``HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\Shell Icons``
+
 **When renaming icons**
 
 A folder ``C:\Users\<username>\.DesktopBackup`` when renaming current user icons and a folder ``C:\Users\Public\.DesktopBackup`` when renaming *all* icons.
